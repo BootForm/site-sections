@@ -3,7 +3,7 @@
 **[Browse them live: bootform.github.io/site-sections](https://bootform.github.io/site-sections/)**
 
 Copy-paste page sections for a real website: heroes, feature grids, how it works, testimonials,
-pricing, FAQs, calls to action, footers and content grids. 27 of them, each rendering live next to
+pricing, FAQs, calls to action, footers and content grids. 28 of them, each rendering live next to
 its code, with a switch to see it at desktop, tablet or phone width, and a light/dark toggle.
 
 Written in Tailwind CSS v4, and made to survive being pasted into a VitePress page, which most
@@ -16,7 +16,7 @@ section libraries don't (see [Why some classes end in `!`](#why-some-classes-end
 | [Heroes](https://bootform.github.io/site-sections/heroes.html) | Centered, split with image, photo backdrop, with a form, announcement and screenshot |
 | [Features](https://bootform.github.io/site-sections/features.html) | Icon grid, alternating image and text, tabs (no JavaScript), sticky heading, bento grid |
 | [How it works](https://bootform.github.io/site-sections/steps.html) | Numbered steps, timeline |
-| [Social proof](https://bootform.github.io/site-sections/social-proof.html) | Testimonial cards, quote banner, logo strip, stats row |
+| [Social proof](https://bootform.github.io/site-sections/social-proof.html) | Testimonial cards, quote banner, logo strip, stats row, review score |
 | [Pricing and FAQ](https://bootform.github.io/site-sections/pricing.html) | Two tiers, three tiers, comparison table, FAQ accordion |
 | [Calls to action and footers](https://bootform.github.io/site-sections/cta-footers.html) | CTA band, newsletter band, simple footer, footer with columns |
 | [Content](https://bootform.github.io/site-sections/content.html) | Card grid, team, photo gallery |

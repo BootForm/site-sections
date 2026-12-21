@@ -44,7 +44,8 @@
         { "id": "testimonial-cards", "title": "Testimonial cards", "description": "Three short quotes, each with a name, a role and an initials avatar, so nobody needs a headshot.", "notes": ["Use real quotes from real customers, with their permission. Made-up testimonials are worse than none."] },
         { "id": "testimonial-banner", "title": "Quote banner", "description": "One big quote on its own. For the single testimonial that says it best." },
         { "id": "logo-strip", "title": "Logo strip", "description": "A row of customer or partner names, greyed out so they don't compete with your own brand. The example names are made up.", "notes": ["Swap each text wordmark for the real logo (an <code>&lt;img&gt;</code> or inline SVG), and only list companies that agreed to it."] },
-        { "id": "stats", "title": "Stats row", "description": "Three or four numbers with labels. Two columns on a phone, all in a row on a desktop." }
+        { "id": "stats", "title": "Stats row", "description": "Three or four numbers with labels. Two columns on a phone, all in a row on a desktop." },
+        { "id": "review-score", "title": "Review score", "description": "Show your overall rating, review count and scores by source. The examples are fictional.", "notes": ["Replace every sample score and the review count with your own verified data. Update the screen-reader text and the star row to match your overall score."] }
       ]
     },
     {
