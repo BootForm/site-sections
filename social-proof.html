@@ -45,7 +45,7 @@
 <main class="mx-auto max-w-6xl px-6 py-12">
   <h1 class="text-3xl font-bold tracking-tight">Social proof</h1>
   <p class="mt-3 max-w-3xl text-black/70 dark:text-white/70">Why a visitor should believe you: what other people said, who uses you, and the numbers.</p>
-  <p class="mt-4 flex flex-wrap gap-x-4 gap-y-1 text-sm"><a href="#testimonial-cards" class="text-brand-600 hover:underline">Testimonial cards</a><a href="#testimonial-banner" class="text-brand-600 hover:underline">Quote banner</a><a href="#logo-strip" class="text-brand-600 hover:underline">Logo strip</a><a href="#stats" class="text-brand-600 hover:underline">Stats row</a></p>
+  <p class="mt-4 flex flex-wrap gap-x-4 gap-y-1 text-sm"><a href="#testimonial-cards" class="text-brand-600 hover:underline">Testimonial cards</a><a href="#testimonial-banner" class="text-brand-600 hover:underline">Quote banner</a><a href="#logo-strip" class="text-brand-600 hover:underline">Logo strip</a><a href="#stats" class="text-brand-600 hover:underline">Stats row</a><a href="#review-score" class="text-brand-600 hover:underline">Review score</a></p>
   <div class="mt-10">
   <section id="testimonial-cards" class="scroll-mt-24 border-b border-black/10 py-12 first:pt-0 last:border-0 dark:border-white/10">
     <div class="flex flex-wrap items-baseline justify-between gap-2">
@@ -296,6 +296,105 @@
       &lt;dd class=&quot;ml-0! text-4xl font-bold tracking-tight&quot;&gt;4.9&lt;/dd&gt;
     &lt;/div&gt;
   &lt;/dl&gt;
+&lt;/section&gt;</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <section id="review-score" class="scroll-mt-24 border-b border-black/10 py-12 first:pt-0 last:border-0 dark:border-white/10">
+    <div class="flex flex-wrap items-baseline justify-between gap-2">
+      <h2 class="text-xl font-bold tracking-tight"><a href="#review-score" class="hover:text-brand-600">Review score</a></h2>
+      <code class="text-xs text-black/50 dark:text-white/50">sections/social-proof/review-score.html</code>
+    </div>
+    <p class="mt-2 max-w-3xl text-sm leading-relaxed text-black/70 dark:text-white/70">Show your overall rating, review count and scores by source. The examples are fictional.</p>
+    <ul class="mt-3 list-disc space-y-1 pl-5 text-sm text-black/60 dark:text-white/60"><li>Replace every sample score and the review count with your own verified data. Update the screen-reader text and the star row to match your overall score.</li></ul>
+    <div class="mt-5 overflow-hidden rounded-xl border border-black/10 dark:border-white/10">
+      <div class="flex items-center justify-between gap-2 border-b border-black/10 bg-white px-3 py-2 dark:border-white/10 dark:bg-white/5">
+        <div class="flex gap-1" role="group" aria-label="Preview width">
+          <button type="button" data-width="100%" aria-pressed="true" class="rounded px-2.5 py-1 text-xs font-medium aria-pressed:bg-brand-500 aria-pressed:text-white">Desktop</button>
+          <button type="button" data-width="768px" aria-pressed="false" class="rounded px-2.5 py-1 text-xs font-medium aria-pressed:bg-brand-500 aria-pressed:text-white">Tablet</button>
+          <button type="button" data-width="390px" aria-pressed="false" class="rounded px-2.5 py-1 text-xs font-medium aria-pressed:bg-brand-500 aria-pressed:text-white">Mobile</button>
+        </div>
+      </div>
+      <div class="overflow-x-auto bg-neutral-200 dark:bg-black/40">
+        <iframe data-preview title="Review score preview" loading="lazy" srcdoc="&lt;!doctype html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;script src=&quot;https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4&quot;&gt;&lt;/script&gt;&lt;style type=&quot;text/tailwindcss&quot;&gt;@custom-variant dark (&amp;:where(.dark, .dark *));
+  @theme {
+    --color-brand-50: #eef2ff;
+    --color-brand-500: #4f46e5;
+    --color-brand-600: #4338ca;
+  }&lt;/style&gt;
+&lt;script&gt;if (parent.document.documentElement.classList.contains('dark')) document.documentElement.classList.add('dark')&lt;/script&gt;
+&lt;/head&gt;&lt;body class=&quot;bg-white text-neutral-900 antialiased dark:bg-neutral-950 dark:text-neutral-100&quot;&gt;&lt;section class=&quot;mx-auto max-w-6xl px-6 py-16 sm:py-24&quot;&gt;
+  &lt;div class=&quot;grid gap-8 rounded-2xl bg-neutral-50 p-6 ring-1 ring-black/10 sm:p-8 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] md:items-center lg:p-12 dark:bg-neutral-900 dark:ring-white/10&quot;&gt;
+    &lt;div&gt;
+      &lt;p class=&quot;my-0! text-xs font-semibold uppercase tracking-wider text-brand-600 dark:text-brand-50&quot;&gt;Example ratings&lt;/p&gt;
+      &lt;h2 class=&quot;mt-2! mb-0! border-t-0! pt-0! text-3xl! font-bold! leading-tight! tracking-tight&quot;&gt;Guest reviews&lt;/h2&gt;
+      &lt;div class=&quot;mt-4 flex flex-wrap items-center gap-x-4 gap-y-2&quot;&gt;
+        &lt;span aria-hidden=&quot;true&quot; class=&quot;text-5xl font-bold leading-none tracking-tight tabular-nums&quot;&gt;4.9&lt;/span&gt;
+        &lt;span class=&quot;sr-only&quot;&gt;Rated 4.9 out of 5&lt;/span&gt;
+        &lt;span class=&quot;flex gap-1 text-brand-600 dark:text-brand-50&quot;&gt;
+          &lt;svg aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot; class=&quot;size-5&quot; fill=&quot;currentColor&quot;&gt;&lt;path d=&quot;m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9-6.2-3.3-6.2 3.3 1.2-6.9-5-4.9 6.9-1z&quot;/&gt;&lt;/svg&gt;
+          &lt;svg aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot; class=&quot;size-5&quot; fill=&quot;currentColor&quot;&gt;&lt;path d=&quot;m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9-6.2-3.3-6.2 3.3 1.2-6.9-5-4.9 6.9-1z&quot;/&gt;&lt;/svg&gt;
+          &lt;svg aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot; class=&quot;size-5&quot; fill=&quot;currentColor&quot;&gt;&lt;path d=&quot;m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9-6.2-3.3-6.2 3.3 1.2-6.9-5-4.9 6.9-1z&quot;/&gt;&lt;/svg&gt;
+          &lt;svg aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot; class=&quot;size-5&quot; fill=&quot;currentColor&quot;&gt;&lt;path d=&quot;m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9-6.2-3.3-6.2 3.3 1.2-6.9-5-4.9 6.9-1z&quot;/&gt;&lt;/svg&gt;
+          &lt;svg aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot; class=&quot;size-5&quot; fill=&quot;currentColor&quot;&gt;&lt;path d=&quot;m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9-6.2-3.3-6.2 3.3 1.2-6.9-5-4.9 6.9-1z&quot;/&gt;&lt;/svg&gt;
+        &lt;/span&gt;
+      &lt;/div&gt;
+      &lt;p class=&quot;mt-2! mb-0! text-sm text-neutral-600 dark:text-neutral-300&quot;&gt;From 120 sample reviews&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;dl class=&quot;my-0! grid gap-3 sm:grid-cols-3&quot;&gt;
+      &lt;div class=&quot;flex items-baseline justify-between gap-2 rounded-xl bg-white p-4 sm:flex-col dark:bg-neutral-950&quot;&gt;
+        &lt;dt class=&quot;text-sm text-neutral-600 dark:text-neutral-300&quot;&gt;Stays&lt;/dt&gt;
+        &lt;dd class=&quot;ml-0! text-xl font-semibold tabular-nums&quot;&gt;4.9&lt;span class=&quot;sr-only&quot;&gt; out of 5&lt;/span&gt;&lt;/dd&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;flex items-baseline justify-between gap-2 rounded-xl bg-white p-4 sm:flex-col dark:bg-neutral-950&quot;&gt;
+        &lt;dt class=&quot;text-sm text-neutral-600 dark:text-neutral-300&quot;&gt;Local trips&lt;/dt&gt;
+        &lt;dd class=&quot;ml-0! text-xl font-semibold tabular-nums&quot;&gt;4.8&lt;span class=&quot;sr-only&quot;&gt; out of 5&lt;/span&gt;&lt;/dd&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;flex items-baseline justify-between gap-2 rounded-xl bg-white p-4 sm:flex-col dark:bg-neutral-950&quot;&gt;
+        &lt;dt class=&quot;text-sm text-neutral-600 dark:text-neutral-300&quot;&gt;Guest service&lt;/dt&gt;
+        &lt;dd class=&quot;ml-0! text-xl font-semibold tabular-nums&quot;&gt;5.0&lt;span class=&quot;sr-only&quot;&gt; out of 5&lt;/span&gt;&lt;/dd&gt;
+      &lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/section&gt;&lt;/body&gt;&lt;/html&gt;" class="mx-auto block h-96 w-full max-w-full bg-white transition-[width] dark:bg-neutral-950"></iframe>
+      </div>
+      <div class="relative">
+        <button type="button" class="copy-btn absolute right-3 top-3 z-10 rounded border border-white/20 bg-white/10 px-2 py-1 text-xs font-medium text-white hover:bg-white/20">Copy</button>
+        <pre><code class="language-markup">&lt;section class=&quot;mx-auto max-w-6xl px-6 py-16 sm:py-24&quot;&gt;
+  &lt;div class=&quot;grid gap-8 rounded-2xl bg-neutral-50 p-6 ring-1 ring-black/10 sm:p-8 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] md:items-center lg:p-12 dark:bg-neutral-900 dark:ring-white/10&quot;&gt;
+    &lt;div&gt;
+      &lt;p class=&quot;my-0! text-xs font-semibold uppercase tracking-wider text-brand-600 dark:text-brand-50&quot;&gt;Example ratings&lt;/p&gt;
+      &lt;h2 class=&quot;mt-2! mb-0! border-t-0! pt-0! text-3xl! font-bold! leading-tight! tracking-tight&quot;&gt;Guest reviews&lt;/h2&gt;
+      &lt;div class=&quot;mt-4 flex flex-wrap items-center gap-x-4 gap-y-2&quot;&gt;
+        &lt;span aria-hidden=&quot;true&quot; class=&quot;text-5xl font-bold leading-none tracking-tight tabular-nums&quot;&gt;4.9&lt;/span&gt;
+        &lt;span class=&quot;sr-only&quot;&gt;Rated 4.9 out of 5&lt;/span&gt;
+        &lt;span class=&quot;flex gap-1 text-brand-600 dark:text-brand-50&quot;&gt;
+          &lt;svg aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot; class=&quot;size-5&quot; fill=&quot;currentColor&quot;&gt;&lt;path d=&quot;m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9-6.2-3.3-6.2 3.3 1.2-6.9-5-4.9 6.9-1z&quot;/&gt;&lt;/svg&gt;
+          &lt;svg aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot; class=&quot;size-5&quot; fill=&quot;currentColor&quot;&gt;&lt;path d=&quot;m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9-6.2-3.3-6.2 3.3 1.2-6.9-5-4.9 6.9-1z&quot;/&gt;&lt;/svg&gt;
+          &lt;svg aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot; class=&quot;size-5&quot; fill=&quot;currentColor&quot;&gt;&lt;path d=&quot;m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9-6.2-3.3-6.2 3.3 1.2-6.9-5-4.9 6.9-1z&quot;/&gt;&lt;/svg&gt;
+          &lt;svg aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot; class=&quot;size-5&quot; fill=&quot;currentColor&quot;&gt;&lt;path d=&quot;m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9-6.2-3.3-6.2 3.3 1.2-6.9-5-4.9 6.9-1z&quot;/&gt;&lt;/svg&gt;
+          &lt;svg aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot; class=&quot;size-5&quot; fill=&quot;currentColor&quot;&gt;&lt;path d=&quot;m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9-6.2-3.3-6.2 3.3 1.2-6.9-5-4.9 6.9-1z&quot;/&gt;&lt;/svg&gt;
+        &lt;/span&gt;
+      &lt;/div&gt;
+      &lt;p class=&quot;mt-2! mb-0! text-sm text-neutral-600 dark:text-neutral-300&quot;&gt;From 120 sample reviews&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;dl class=&quot;my-0! grid gap-3 sm:grid-cols-3&quot;&gt;
+      &lt;div class=&quot;flex items-baseline justify-between gap-2 rounded-xl bg-white p-4 sm:flex-col dark:bg-neutral-950&quot;&gt;
+        &lt;dt class=&quot;text-sm text-neutral-600 dark:text-neutral-300&quot;&gt;Stays&lt;/dt&gt;
+        &lt;dd class=&quot;ml-0! text-xl font-semibold tabular-nums&quot;&gt;4.9&lt;span class=&quot;sr-only&quot;&gt; out of 5&lt;/span&gt;&lt;/dd&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;flex items-baseline justify-between gap-2 rounded-xl bg-white p-4 sm:flex-col dark:bg-neutral-950&quot;&gt;
+        &lt;dt class=&quot;text-sm text-neutral-600 dark:text-neutral-300&quot;&gt;Local trips&lt;/dt&gt;
+        &lt;dd class=&quot;ml-0! text-xl font-semibold tabular-nums&quot;&gt;4.8&lt;span class=&quot;sr-only&quot;&gt; out of 5&lt;/span&gt;&lt;/dd&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;flex items-baseline justify-between gap-2 rounded-xl bg-white p-4 sm:flex-col dark:bg-neutral-950&quot;&gt;
+        &lt;dt class=&quot;text-sm text-neutral-600 dark:text-neutral-300&quot;&gt;Guest service&lt;/dt&gt;
+        &lt;dd class=&quot;ml-0! text-xl font-semibold tabular-nums&quot;&gt;5.0&lt;span class=&quot;sr-only&quot;&gt; out of 5&lt;/span&gt;&lt;/dd&gt;
+      &lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
 &lt;/section&gt;</code></pre>
       </div>
     </div>
